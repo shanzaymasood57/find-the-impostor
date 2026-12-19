@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1083662484638",
+    "project_id": "find-the-impostor-336a8",
+    "storage_bucket": "find-the-impostor-336a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083662484638:android:4af6c4be6d89a4d8c0a78f",
+        "android_client_info": {
+          "package_name": "com.example.find_the_impostor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnS69uNoZx_vOQARtv-LdnDSO5NyyvO_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
